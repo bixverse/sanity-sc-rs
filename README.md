@@ -1,4 +1,4 @@
-[![CI](https://github.com/GregorLueg/sanity-sc-rs/actions/workflows/test.yml/badge.svg)](https://github.com/GregorLueg/sanity-sc-rs/actions/workflows/test.yml)
+[![CI](https://github.com/bixverse/sanity-sc-rs/actions/workflows/test.yml/badge.svg)](https://github.com/bixverse/sanity-sc-rs/actions/workflows/test.yml)
 [![Crates.io](https://img.shields.io/crates/v/sanity-sc-rs.svg)](https://crates.io/crates/sanity-sc-rs)
 [![docs.rs](https://img.shields.io/docsrs/sanity-sc-rs)](https://docs.rs/sanity-sc-rs)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -15,7 +15,7 @@ get back a posterior log expression level and its error bar. For every gene, you
 also get the mean log transcription quotient, its error bar and the variance in
 log fold change.
 
-This exists mainly to feed [`bonsai-rs`](https://github.com/GregorLueg/bonsai-rs).
+This exists mainly to feed [`bonsai-rs`](https://github.com/bixverse/bonsai-rs).
 Bonsai marginalises over per-cell, per-feature measurement noise. Without real
 error bars it's a different and worse method, and Sanity is where those error
 bars come from. The intended chain for scRNA-seq is raw UMIs, then Sanity, then
@@ -23,7 +23,7 @@ Bonsai.
 
 Feed it raw counts only. Anything already log-normalised is the wrong input: the
 whole point of the method is to model the Poisson sampling in the raw counts.
-Changes live in the [CHANGELOG](https://github.com/GregorLueg/sanity-sc-rs/blob/main/CHANGELOG.md).
+Changes live in the [CHANGELOG](https://github.com/bixverse/sanity-sc-rs/blob/main/CHANGELOG.md).
 
 ## Installation
 
@@ -201,3 +201,14 @@ restates the mathematics of the paper's Supplementary Information in our own
 notation. See `docs/PROVENANCE.md` for the full position and the disclosure.
 
 If you use this, cite the original paper.
+
+---
+
+<p align="center">
+  <a href="https://github.com/bixverse">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bixverse/.github/main/profile/assets/bixverse-dark.png">
+      <img alt="Part of bixverse" src="https://raw.githubusercontent.com/bixverse/.github/main/profile/assets/bixverse-light.png" width="240">
+    </picture>
+  </a>
+</p>

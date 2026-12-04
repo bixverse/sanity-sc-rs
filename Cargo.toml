@@ -5,7 +5,7 @@ edition = "2024"
 authors = ["Gregor Lueg <gregorlueg@me.com>"]
 license = "MIT"
 description = "Bayesian inference of gene expression states from single cell UMI counts. A clean-room Rust implementation of the Sanity method, returning posterior log expression levels and their error bars."
-repository = "https://github.com/GregorLueg/sanity-sc-rs"
+repository = "https://github.com/bixverse/sanity-sc-rs"
 keywords = ["bioinformatics", "single-cell", "normalisation", "bayesian", "rna-seq"]
 categories = [
     "algorithms",
