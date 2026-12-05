@@ -12,7 +12,7 @@ concurrency:
 
 jobs:
   test:
-    uses: GregorLueg/personal-actions/.github/workflows/rust-test.yml@v1
+    uses: bixverse/actions/.github/workflows/rust-test.yml@v1
     with:
       # Builds the gpu feature everywhere it runs, so a CubeCL break shows up
       # in the CPU lane too. Without gpu-tests nothing here needs an adapter.
